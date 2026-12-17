@@ -1,0 +1,47 @@
+# ==================================
+# Angular / Node.js
+# ==================================
+
+node_modules/
+dist/
+.angular/
+coverage/
+*.tsbuildinfo
+
+# ==================================
+# Environment variables
+# ==================================
+
+.env
+.env.*
+!.env.example
+
+# ==================================
+# IDE / Editor
+# ==================================
+
+.vscode/
+.idea/
+
+# ==================================
+# Logs
+# ==================================
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+coverage/
